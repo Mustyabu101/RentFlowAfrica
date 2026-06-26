@@ -50,3 +50,18 @@ Swagger UI is available at:
 
 Developer:
 Mustapha Abubakar Ahmad
+
+## Test Results
+
+- Test suite: `pytest`
+- Result: `2 passed, 0 failed` (1 warning recorded during run)
+- Files tested: `tests/test_auth.py`
+
+How to run:
+
+```bash
+venv\\Scripts\\python.exe -m pytest -q
+```
+
+Common issues:
+- If tests hang during import, ensure the virtualenv is activated and dependencies are installed (`pip install -r requirements.txt`).
